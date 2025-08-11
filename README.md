@@ -207,11 +207,6 @@ Contributions are welcome! Here's how to participate:
 
 ## 📝 Changelog
 
-### Version 2.0.0 (2024-08-11)
-- ✨ Added hyperbolic functions
-- 🔧 Improved BigDecimal management
-- 🐛 Fixed division by zero bugs
-- 📱 Optional graphical interface
 
 ### Version 1.5.0 (2024-07-15)
 - ✨ Implementation of inverse trigonometric functions
